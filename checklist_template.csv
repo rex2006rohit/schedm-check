@@ -1,0 +1,9 @@
+id,section,clause_ref,question,category,weight,applies_to,version,active
+1,Premises,DEMO,[DEMO ROW - replace with real Schedule M question] Is there clear segregation between production and storage areas?,Major,3,All,demo,true
+2,Premises,DEMO,[DEMO ROW - replace with real Schedule M question] Are premises kept clean and in good repair?,Minor,1,All,demo,true
+3,Documentation,DEMO,[DEMO ROW - replace with real Schedule M question] Are approved SOPs available at the point of use?,Critical,5,All,demo,true
+4,Documentation,DEMO,[DEMO ROW - replace with real Schedule M question] Are batch manufacturing records complete and signed?,Critical,5,All,demo,true
+5,Quality Control,DEMO,[DEMO ROW - replace with real Schedule M question] Are test results recorded at the time of testing?,Critical,5,All,demo,true
+6,Quality Control,DEMO,[DEMO ROW - replace with real Schedule M question] Are reference standards and reagents labelled and in date?,Major,3,All,demo,true
+7,Water system,DEMO,[DEMO ROW - replace with real Schedule M question] Is water quality monitored on a defined schedule?,Major,3,Liquid oral,demo,true
+8,Sterile area,DEMO,[DEMO ROW - replace with real Schedule M question] Is environmental monitoring of the sterile area performed and recorded?,Critical,5,Injectable,demo,true
